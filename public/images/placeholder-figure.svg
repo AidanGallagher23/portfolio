@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Placeholder figure">
+  <rect width="800" height="450" fill="#11151f"/>
+  <g stroke="#2a3247" stroke-width="1">
+    <path d="M60 390 H740 M60 390 V40"/>
+    <path d="M60 300 H740 M60 210 H740 M60 120 H740" stroke-dasharray="4 6"/>
+  </g>
+  <path d="M60 370 C 200 360, 300 150, 420 140 S 660 320, 740 80" fill="none" stroke="#22c55e" stroke-width="2.5"/>
+  <text x="400" y="235" font-family="ui-monospace, Menlo, monospace" font-size="22" fill="#8b94a7" text-anchor="middle">REPLACE ME — research figure</text>
+</svg>

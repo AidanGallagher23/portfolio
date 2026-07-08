@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+
+    <!-- Default meta; overridden per-route by useMeta() -->
+    <title>Aidan Gallagher — CS & Physics</title>
+    <meta
+      name="description"
+      content="Aidan Gallagher — Computer Science and Physics student at the University of San Diego. Undergraduate researcher on SCALESim, founder of Torrey Studio."
+    />
+
+    <!-- Open Graph / social preview. REPLACE ME: put a real 1200x630 image at /og.png -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Aidan Gallagher — CS & Physics" />
+    <meta
+      property="og:description"
+      content="Computer Science and Physics student, undergraduate researcher (SCALESim), founder of Torrey Studio."
+    />
+    <meta property="og:image" content="/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Set theme before first paint to avoid a flash of the wrong mode -->
+    <script>
+      try {
+        if (localStorage.getItem('theme') === 'light') {
+          document.documentElement.classList.remove('dark')
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

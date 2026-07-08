@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Placeholder screenshot">
+  <rect width="800" height="450" fill="#11151f"/>
+  <rect x="40" y="30" width="720" height="40" rx="8" fill="#1a2030"/>
+  <circle cx="66" cy="50" r="6" fill="#2a3247"/><circle cx="88" cy="50" r="6" fill="#2a3247"/><circle cx="110" cy="50" r="6" fill="#2a3247"/>
+  <rect x="40" y="90" width="440" height="330" rx="8" fill="#1a2030"/>
+  <rect x="500" y="90" width="260" height="155" rx="8" fill="#1a2030"/>
+  <rect x="500" y="265" width="260" height="155" rx="8" fill="#1a2030"/>
+  <text x="400" y="240" font-family="ui-monospace, Menlo, monospace" font-size="22" fill="#8b94a7" text-anchor="middle">REPLACE ME — screenshot</text>
+</svg>

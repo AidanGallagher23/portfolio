@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Placeholder logo">
+  <rect width="800" height="450" fill="#11151f"/>
+  <circle cx="400" cy="200" r="70" fill="none" stroke="#22c55e" stroke-width="3"/>
+  <text x="400" y="212" font-family="ui-monospace, Menlo, monospace" font-size="34" fill="#22c55e" text-anchor="middle">TS</text>
+  <text x="400" y="330" font-family="ui-monospace, Menlo, monospace" font-size="22" fill="#8b94a7" text-anchor="middle">REPLACE ME — logo</text>
+</svg>
